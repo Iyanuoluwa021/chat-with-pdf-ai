@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>DocuChat AI</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📄 DocuChat AI</h1>
+
+<div class="upload-area" id="uploadArea">
+Drag & Drop PDF Here
+<input type="file" id="pdfFile">
+</div>
+
+<div id="chatBox"></div>
+
+<div class="chat-input">
+
+<input type="text" id="question" placeholder="Ask about your documents...">
+
+<button onclick="askQuestion()">Send</button>
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
